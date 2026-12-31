@@ -1,0 +1,23 @@
+name: RaidPluginV2
+version: 1.0
+main: me.raid.simpleteam.SimpleRaidPlugin
+api-version: '1.20'
+commands:
+  team:
+    description: 두 플레이어를 팀으로 묶습니다.
+    usage: /team <플레이어1>,<플레이어2>
+  unteam:
+    description: 두 플레이어의 팀을 해체합니다. (10초간 피해 방지)
+    usage: /unteam <플레이어1>,<플레이어2>
+  top:
+    description: 현재 위치의 가장 높은 지상으로 이동합니다.
+    usage: /top
+  tpa:
+    description: 플레이어에게 순간이동 요청을 보냅니다.
+    usage: /tpa <플레이어>
+  tpaaccept:
+    description: TPA 요청을 수락합니다.
+    usage: /tpaaccept <요청자>
+  tpadeny:
+    description: TPA 요청을 거절합니다.
+    usage: /tpadeny <요청자>
